@@ -1,0 +1,112 @@
+:root {
+    --coffee-dark: #2c1810;
+    --coffee-primary: #6f4e37;
+    --coffee-accent: #c88a4b;
+    --coffee-cream: #f7f1e8;
+    --coffee-card: #fffdf9;
+    --coffee-border: #e6d7c3;
+}
+
+body {
+    background-color: var(--coffee-cream);
+    color: var(--coffee-dark);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-wrapper {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #23120b 0%, #5c3d28 55%, #8b5e3c 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.login-card {
+    max-width: 430px;
+    width: 100%;
+    border: none;
+    border-radius: 18px;
+    background-color: var(--coffee-card);
+    box-shadow: 0 20px 45px rgba(24, 12, 6, 0.35);
+    overflow: hidden;
+}
+
+.login-header {
+    background-color: var(--coffee-dark);
+    color: #fff8ee;
+    padding: 28px 24px;
+    text-align: center;
+}
+
+.navbar-coffee {
+    background-color: var(--coffee-dark);
+    box-shadow: 0 4px 16px rgba(44, 24, 16, 0.15);
+}
+
+.card-coffee {
+    background-color: var(--coffee-card);
+    border: 1px solid var(--coffee-border);
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(44, 24, 16, 0.06);
+}
+
+.card-header-coffee {
+    background-color: var(--coffee-primary);
+    color: #fff;
+    border-bottom: none;
+    padding: 14px 20px;
+}
+
+.btn-coffee {
+    background-color: var(--coffee-primary);
+    border-color: var(--coffee-primary);
+    color: #fff;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.btn-coffee:hover,
+.btn-coffee:focus {
+    background-color: var(--coffee-dark);
+    border-color: var(--coffee-dark);
+    color: #fff;
+}
+
+.btn-caramel {
+    background-color: var(--coffee-accent);
+    border-color: var(--coffee-accent);
+    color: #fff;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.btn-caramel:hover {
+    background-color: #a96f34;
+    border-color: #a96f34;
+    color: #fff;
+}
+
+.table thead.thead-coffee th {
+    background-color: #efe2d0;
+    color: var(--coffee-dark);
+    border-color: var(--coffee-border);
+    vertical-align: middle;
+}
+
+.table td {
+    vertical-align: middle;
+    border-color: var(--coffee-border);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--coffee-primary);
+    box-shadow: 0 0 0 0.2rem rgba(111, 78, 55, 0.2);
+}
+
+.badge-kategori {
+    background-color: #f3e5d3;
+    color: var(--coffee-dark);
+    border: 1px solid #dcc4a6;
+}
